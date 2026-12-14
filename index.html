@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8E%84%3C/text%3E%3C/svg%3E">
+<title>SINOFIL 2026 Christmas Party</title>
+<link rel="stylesheet" href="vendor/fontawesome/css/fontawesome.min.css">
+<link rel="stylesheet" href="vendor/fontawesome/css/solid.min.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("sinofilTheme.v1")||"green"}catch(e){}</script>
+<link rel="stylesheet" href="css/style.css?v=10">
+<link rel="stylesheet" href="css/theme-pop.css?v=10">
+<link rel="stylesheet" href="css/theme-ticket.css?v=10">
+</head>
+<body>
+<header><div class="bar">
+  <div class="brand"><i class="fa-solid fa-tree"></i><span>SINOFIL 2026 <b>Christmas Party</b></span></div>
+  <ol class="steps" id="steps" aria-label="Progress"></ol>
+  <div class="themewrap"><button type="button" class="tbtn" id="themeBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu" title="Change theme"><i class="fa-solid fa-palette"></i><span>Theme</span></button><div class="tmenu" id="themeMenu" role="menu" aria-label="Theme" hidden></div></div>
+</div></header>
+
+<main>
+  <!-- 1. Setup -->
+  <section id="v-setup" hidden>
+    <div class="panel">
+      <h2>Theme</h2>
+      <p class="sub">Pick how the whole page looks. It changes right away and is remembered on this computer.</p>
+      <div class="tlist" id="themeList" role="radiogroup" aria-label="Theme"></div>
+    </div>
+    <div class="panel">
+      <h2>How many contestants?</h2>
+      <p class="sub">Each one gets a numbered card. Paste a list of names to fill them in at once, or type them below.</p>
+      <div class="row" style="margin-bottom:12px"><input class="field" id="countIn" type="number" min="2" max="150" style="width:110px" aria-label="Number of contestants"><button class="btn alt" id="applyCount"><i class="fa-solid fa-users"></i>Set count</button></div>
+      <textarea class="field" id="bulk" rows="3" placeholder="Santa Claus&#10;Grinch&#10;Elf on the Shelf" aria-label="Names, one per line"></textarea>
+      <button class="btn alt" id="applyBulk" style="margin:10px 0 16px"><i class="fa-solid fa-list"></i>Use this list</button>
+      <div class="names" id="names"></div>
+    </div>
+    <div class="panel">
+      <h2>Votes per voter</h2>
+      <p class="sub">How many votes each person can place before they confirm.</p>
+      <input class="field" id="perIn" type="number" min="1" max="10" style="width:110px" aria-label="Votes per voter">
+      <label class="chk"><input type="checkbox" id="repeatIn">Allow several votes for the same costume</label>
+    </div>
+    <div class="row" style="justify-content:space-between">
+      <div class="row"><button class="btn line" id="backup"><i class="fa-solid fa-file-export"></i>Download backup</button><button class="btn line" id="restoreBtn"><i class="fa-solid fa-upload"></i>Restore backup</button><input type="file" id="restore" accept="application/json" hidden><button class="btn danger" id="wipe"><i class="fa-solid fa-trash"></i>Erase everything</button></div>
+      <div><button class="btn big" id="start"><i class="fa-solid fa-play"></i>Start voting</button></div>
+    </div>
+    <p class="hint" id="startHint"></p>
+  </section>
+
+  <!-- 2. Voting -->
+  <section id="v-voting" hidden>
+    <div class="hero"><p class="kicker">Costume contest</p><h1>Pick your <span>favorite</span> costume</h1><p class="lead" id="lead"></p></div>
+    <div class="tools">
+      <div class="search"><i class="fa-solid fa-magnifying-glass"></i><input class="field" id="search" type="search" placeholder="Find a contestant" aria-label="Find a contestant"></div>
+      <div class="count">Voters so far <b id="ballots">0</b></div>
+      <button class="btn line" id="undoBtn"><i class="fa-solid fa-rotate-left"></i>Undo last voter</button>
+      <button class="btn line" id="toSetup"><i class="fa-solid fa-gear"></i>Back to setup</button>
+      <button class="btn alt" id="finalize"><i class="fa-solid fa-flag-checkered"></i>Finalize voting</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="noMatch" hidden><i class="fa-solid fa-magnifying-glass"></i><p>No contestant matches that search.</p></div>
+  </section>
+
+  <!-- 3. Results -->
+  <section id="v-final" hidden>
+    <div class="row" style="justify-content:space-between;margin-bottom:16px">
+      <div><h2 id="winTitle">Top 4</h2><p class="sub" style="margin:0" id="finalNote"></p></div>
+      <div class="row"><button class="btn line" id="csvBtn"><i class="fa-solid fa-file-csv"></i>Export CSV</button><button class="btn line" id="reopen"><i class="fa-solid fa-rotate-left"></i>Reopen voting</button><button class="btn danger" id="newEvent"><i class="fa-solid fa-trash"></i>Start a new event</button></div>
+    </div>
+    <div class="stats" id="stats"></div>
+    <ol class="rank" id="rankList"></ol>
+    <details class="more" id="othersBox" hidden><summary id="othersSum"></summary><ol class="rank" id="othersList"></ol></details>
+  </section>
+  <p class="ver">Build 10: theme effects</p>
+</main>
+
+<div class="dock" id="dock" hidden><div class="in">
+  <div class="pick"><small id="selCount"></small><b id="selNames"></b></div>
+  <button class="btn line" id="clear"><i class="fa-solid fa-xmark"></i>Clear</button>
+  <button class="btn big" id="confirm"><i class="fa-solid fa-check"></i>Confirm vote</button>
+</div></div>
+<dialog id="dlg" aria-labelledby="dlgT"><h2 id="dlgT"></h2><p class="sub" id="dlgP" style="margin:6px 0 0"></p><div class="row" style="justify-content:flex-end;margin-top:18px"><button type="button" class="btn line" id="dlgNo">Cancel</button><button type="button" class="btn" id="dlgOk"></button></div></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/app.js?v=10"></script>
+</body>
+</html>
