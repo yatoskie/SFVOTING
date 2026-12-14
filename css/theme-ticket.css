@@ -1,0 +1,98 @@
+/* SINOFIL 2026 Christmas Party - Paper Ticket theme (applies when <html data-theme="ticket">) */
+@font-face{font-family:"Bebas Neue";src:url(../fonts/bebas-neue-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(../fonts/space-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(../fonts/space-mono-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+html[data-theme=ticket]{--txt:var(--ink);--pine:#e9dfc8;--pine2:#f6efdc;--line:#1c1a17;--paper:#f6efdc;--ink:#1c1a17;--cran:#b3261e;--cran-d:#8e1e18;--gold:#b3261e;--mute:#5a5446;--r:4px;--font:"Space Mono",ui-monospace,Menlo,Consolas,monospace;--disp:"Bebas Neue",Impact,"Arial Narrow",sans-serif}
+html[data-theme=ticket] body{color:var(--ink);background:var(--pine);font-size:15px}
+html[data-theme=ticket] :focus-visible{outline-color:var(--cran)}
+html[data-theme=ticket] h1,html[data-theme=ticket] h2,html[data-theme=ticket] .brand,html[data-theme=ticket] .num,html[data-theme=ticket] .disc,html[data-theme=ticket] .pl1,html[data-theme=ticket] .stat b,html[data-theme=ticket] .pop h3{font-family:var(--disp);font-weight:400}
+html[data-theme=ticket] header{background:var(--pine);backdrop-filter:none;border-bottom:3px double var(--ink)}
+html[data-theme=ticket] .brand{font-size:1.8rem;letter-spacing:.04em;font-weight:400}
+html[data-theme=ticket] .brand b{color:var(--cran);font-weight:400}
+html[data-theme=ticket] .brand i{color:var(--ink)}
+html[data-theme=ticket] .steps li{border:1px solid var(--ink);border-radius:0;color:var(--ink);text-transform:uppercase;font-size:.75rem;letter-spacing:.06em}
+html[data-theme=ticket] .steps li.now{background:var(--ink);color:var(--pine)}
+html[data-theme=ticket] .steps li.done{color:var(--cran)}
+html[data-theme=ticket] h2{font-size:1.9rem;letter-spacing:.03em;text-transform:uppercase}
+html[data-theme=ticket] .btn{border:2px solid var(--ink);border-radius:0;box-shadow:3px 3px 0 var(--ink);text-transform:uppercase;letter-spacing:.06em}
+html[data-theme=ticket] .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+html[data-theme=ticket] .btn.alt{background:var(--ink);color:var(--pine)}
+html[data-theme=ticket] .btn.alt:hover{background:#000}
+html[data-theme=ticket] .btn.line{background:var(--pine2);color:var(--ink)}
+html[data-theme=ticket] .btn.line:hover{background:#fff8e8}
+html[data-theme=ticket] .btn.danger{background:var(--pine2);color:var(--cran-d);border-color:var(--cran-d);box-shadow:3px 3px 0 var(--cran-d)}
+html[data-theme=ticket] .btn.danger:hover{background:#f3dcd7}
+html[data-theme=ticket] .field{border:2px solid var(--ink);border-radius:0;background:var(--pine2)}
+html[data-theme=ticket] .panel,html[data-theme=ticket] .stat,html[data-theme=ticket] dialog,html[data-theme=ticket] .more summary,html[data-theme=ticket] .li,html[data-theme=ticket] .pop{background:var(--pine2);border:2px solid var(--ink);border-radius:0}
+html[data-theme=ticket] .panel,html[data-theme=ticket] dialog,html[data-theme=ticket] .pop{box-shadow:5px 5px 0 var(--ink)}
+html[data-theme=ticket] .more summary:hover{background:#fff8e8}
+html[data-theme=ticket] .hint{color:var(--cran-d)}
+html[data-theme=ticket] .hero{margin:4px 0 22px}
+html[data-theme=ticket] .kicker{color:var(--cran);text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;margin:0 0 4px;font-weight:700}
+html[data-theme=ticket] h1{font-size:clamp(2.6rem,8vw,4.6rem);text-transform:uppercase;line-height:1;margin:0 0 6px}
+html[data-theme=ticket] .lead{margin:0;color:var(--mute)}
+html[data-theme=ticket] .count b{color:var(--ink)}
+html[data-theme=ticket] .card{--cut:radial-gradient(circle at 0 62%,transparent 9px,#000 9.5px) left/51% 100% no-repeat,radial-gradient(circle at 100% 62%,transparent 9px,#000 9.5px) right/51% 100% no-repeat;-webkit-mask:var(--cut);mask:var(--cut);border-radius:6px;padding:14px 16px}
+html[data-theme=ticket] .num{font-size:3.2rem;color:var(--cran);letter-spacing:0}
+html[data-theme=ticket] .top i{color:var(--ink)}
+html[data-theme=ticket] .go{border-top:2px dashed var(--ink);color:var(--ink);text-transform:uppercase;font-size:.8rem;margin-top:auto}
+html[data-theme=ticket] .card[aria-pressed=true]{background:var(--ink);color:var(--pine2)}
+html[data-theme=ticket] .card[aria-pressed=true] .num{color:#f4c542}
+html[data-theme=ticket] .minus{border:2px solid var(--ink);border-radius:0;background:var(--pine2);color:var(--ink)}
+html[data-theme=ticket] .dock{background:var(--pine2);backdrop-filter:none;border-top:3px double var(--ink)}
+html[data-theme=ticket] .stat b{font-size:2rem}
+html[data-theme=ticket] .li{display:grid;grid-template-columns:76px 1fr auto}
+html[data-theme=ticket] .li.top{border-left:14px solid var(--cran)}
+html[data-theme=ticket] .li.top::before{content:"";position:absolute;left:99px;top:6px;bottom:6px;border-left:2px dashed rgba(28,26,23,.4)}
+html[data-theme=ticket] .nm{font-family:var(--disp);font-weight:400;font-size:1.7rem;letter-spacing:.03em;text-transform:uppercase;line-height:1.05}
+html[data-theme=ticket] .nm small{font-family:var(--font);font-size:.8rem;letter-spacing:0;text-transform:none;margin-top:2px}
+html[data-theme=ticket] .li em{text-transform:uppercase;font-weight:700}
+html[data-theme=ticket] .bar-i{border-radius:0}
+html[data-theme=ticket] .rib{display:none}
+html[data-theme=ticket] .mdl{width:76px;align-items:flex-start}
+html[data-theme=ticket] .disc{width:58px;height:58px;background:none;border:3px solid var(--cran);color:var(--cran);transform:rotate(-10deg);outline:2px solid var(--cran);outline-offset:-8px;box-shadow:none;font-size:2.2rem}
+html[data-theme=ticket] .r4 .disc{color:var(--cran)}
+html[data-theme=ticket] .pl1{width:76px;color:var(--cran);font-size:1.7rem;text-align:left;padding-left:8px}
+html[data-theme=ticket] .tie{border:1px solid var(--ink);border-radius:0;color:var(--ink);background:none;text-transform:uppercase;font-size:.75rem;font-family:var(--font)}
+html[data-theme=ticket] .tie:hover{background:rgba(28,26,23,.08)}
+html[data-theme=ticket] .pop{left:124px;width:min(320px,calc(100% - 140px));box-shadow:5px 5px 0 var(--ink)}
+html[data-theme=ticket] .pop b{color:var(--cran)}
+html[data-theme=ticket] .pop h3{font-size:1.4rem;letter-spacing:.03em;text-transform:uppercase}
+html[data-theme=ticket] .toast{background:var(--ink);color:var(--pine2);border-radius:0;box-shadow:4px 4px 0 var(--cran)}
+html[data-theme=ticket] .toast button{background:var(--cran);border-radius:0;text-transform:uppercase}
+@media(max-width:600px){html[data-theme=ticket] .li{grid-template-columns:62px 1fr auto}
+html[data-theme=ticket] .mdl,html[data-theme=ticket] .pl1{width:62px}
+html[data-theme=ticket] .disc{width:48px;height:48px;font-size:1.8rem}
+html[data-theme=ticket] .li.top::before{left:79px}
+html[data-theme=ticket] .pop{left:92px;width:calc(100% - 106px)}
+html[data-theme=ticket] .nm{font-size:1.4rem}
+}
+html[data-theme=ticket] dialog,html[data-theme=ticket] .more summary{color:var(--ink)}
+html[data-theme=ticket] .li.top{border-color:var(--ink);border-left-color:var(--cran)}
+html[data-theme=ticket] .nm small{line-height:1.5}
+html[data-theme=ticket] .tbtn{border:2px solid var(--ink);border-radius:0;background:var(--pine2);color:var(--ink);text-transform:uppercase;font-size:.75rem;letter-spacing:.06em;box-shadow:3px 3px 0 var(--ink)}
+html[data-theme=ticket] .tbtn:hover{background:#fff8e8}
+html[data-theme=ticket] .tmenu{background:var(--pine2);color:var(--ink);border:2px solid var(--ink);border-radius:0;box-shadow:5px 5px 0 var(--ink)}
+html[data-theme=ticket] .topt{border-radius:0}
+html[data-theme=ticket] .topt:hover{background:rgba(28,26,23,.08)}
+html[data-theme=ticket] .topt[aria-checked=true]{background:rgba(28,26,23,.14)}
+html[data-theme=ticket] .topt .fa-check{color:var(--cran)}
+html[data-theme=ticket] .topt .tx b{font-family:var(--disp);font-weight:400;font-size:1.3rem;letter-spacing:.03em;text-transform:uppercase}
+html[data-theme=ticket] .tlist .topt{border:2px solid var(--ink)}
+
+/* effects: marquee chase lights, drifting stubs, punch on pick, stamp slam on medals */
+html[data-theme=ticket] header::before,html[data-theme=ticket] header::after{content:"";position:absolute;left:0;right:0;bottom:-13px;height:10px;pointer-events:none}
+html[data-theme=ticket] header::before{background:radial-gradient(circle at 8px 5px,#b9a678 0 2.6px,transparent 3px) 0 0/16px 10px repeat-x}
+html[data-theme=ticket] header::after{background:radial-gradient(circle at 8px 5px,#ffd24a 0 3.4px,rgba(255,210,74,.4) 4px,transparent 7px) 0 0/32px 10px repeat-x;animation:tic-chase 1s steps(1) infinite}
+@keyframes tic-chase{0%{background-position:0 0}50%{background-position:16px 0}}
+html[data-theme=ticket] .pf{opacity:.95}
+html[data-theme=ticket] .pf i{animation:tic-flip calc(var(--fl)*3) ease-in-out infinite}
+@keyframes tic-flip{50%{transform:scaleX(.55)}}
+html[data-theme=ticket] .pf .stub{background:#f6efdc linear-gradient(90deg,#b3261e 0 24%,transparent 24%);border:1px solid #1c1a17;box-shadow:0 1px 2px rgba(28,26,23,.3)}
+html[data-theme=ticket] .pf .dot{background:#1c1a17;border-radius:50%}
+html[data-theme=ticket] .card.just{animation:tic-punch .35s ease-out}
+@keyframes tic-punch{0%{transform:translateY(-4px) rotate(-1.2deg)}55%{transform:translateY(2px) scale(.985)}100%{transform:none}}
+html[data-theme=ticket] .li.top .disc{animation:tic-stamp .5s cubic-bezier(.2,1.5,.35,1) both;animation-delay:calc(var(--i,0)*.14s + .3s)}
+@keyframes tic-stamp{0%{transform:scale(2.6) rotate(-32deg);opacity:0}55%{opacity:1}100%{transform:scale(1) rotate(-10deg);opacity:1}}
+html[data-theme=ticket] .bp{border:1px solid rgba(28,26,23,.6)}
+html[data-theme=ticket] .bp.stub{background:#f6efdc linear-gradient(90deg,#b3261e 0 26%,transparent 26%);border-color:#1c1a17}

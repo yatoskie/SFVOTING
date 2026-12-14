@@ -1,0 +1,81 @@
+/* SINOFIL 2026 Christmas Party - Candy Pop theme (applies when <html data-theme="pop">) */
+@font-face{font-family:"Fredoka";src:url(../fonts/fredoka-latin-wght-normal.woff2) format("woff2");font-weight:300 700;font-display:swap}
+html[data-theme=pop]{--txt:var(--ink);--pine:#fff4df;--pine2:#fff;--line:#1b1b1b;--paper:#fff;--ink:#1b1b1b;--cran:#d62839;--cran-d:#b21f2e;--gold:#d62839;--mute:#5b5348;--sun:#ffc233;--grn:#16763f;--r:18px;--font:"Fredoka",system-ui,-apple-system,"Segoe UI",sans-serif}
+html[data-theme=pop] body{color:var(--ink);background:var(--pine);font-size:17px}
+html[data-theme=pop] :focus-visible{outline-color:var(--cran)}
+html[data-theme=pop] header{background:var(--pine);backdrop-filter:none;border-bottom:3px solid var(--ink)}
+html[data-theme=pop] .brand{font-weight:700;font-size:1.3rem}
+html[data-theme=pop] .brand i{color:var(--grn)}
+html[data-theme=pop] .brand b{background:var(--cran);color:#fff;padding:2px 10px;border-radius:8px;transform:rotate(-2deg);display:inline-block}
+html[data-theme=pop] .steps li{border:3px solid var(--ink);background:#fff;color:var(--ink)}
+html[data-theme=pop] .steps li.now{background:var(--sun);box-shadow:3px 3px 0 var(--ink)}
+html[data-theme=pop] .steps li.done{color:var(--grn)}
+html[data-theme=pop] h2{font-size:1.45rem;font-weight:700}
+html[data-theme=pop] .btn{border:3px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink);font-weight:700}
+html[data-theme=pop] .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+html[data-theme=pop] .btn.alt{background:var(--sun);color:var(--ink)}
+html[data-theme=pop] .btn.alt:hover{background:#ffb300}
+html[data-theme=pop] .btn.line{background:#fff;color:var(--ink)}
+html[data-theme=pop] .btn.line:hover{background:var(--pine)}
+html[data-theme=pop] .btn.danger{background:#fff;border-color:var(--ink);color:var(--cran-d)}
+html[data-theme=pop] .btn.danger:hover{background:#ffe3e6}
+html[data-theme=pop] .field{border:3px solid var(--ink)}
+html[data-theme=pop] .panel,html[data-theme=pop] .stat,html[data-theme=pop] dialog,html[data-theme=pop] .more summary,html[data-theme=pop] .li{background:#fff;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+html[data-theme=pop] .more summary:hover{background:var(--sun)}
+html[data-theme=pop] .hint{color:var(--cran-d);font-weight:600}
+html[data-theme=pop] .hero{margin:4px 0 22px}
+html[data-theme=pop] .kicker{display:inline-block;background:var(--ink);color:#fff;padding:3px 12px;border-radius:999px;font-size:.85rem;font-weight:700;margin:0 0 8px}
+html[data-theme=pop] h1{font-size:clamp(2rem,6vw,3.2rem);margin:0 0 6px;line-height:1.05;font-weight:700}
+html[data-theme=pop] h1 span{background:var(--sun);padding:0 10px;border-radius:12px}
+html[data-theme=pop] .lead{margin:0;color:var(--mute)}
+html[data-theme=pop] .count b{color:var(--ink)}
+html[data-theme=pop] .card{border:3px solid var(--ink);border-radius:20px;box-shadow:5px 5px 0 var(--ink);background:#fff}
+html[data-theme=pop] .card:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+html[data-theme=pop] .num{color:var(--cran)}
+html[data-theme=pop] .cardwrap:nth-child(3n+2) .num{color:var(--grn)}
+html[data-theme=pop] .cardwrap:nth-child(3n) .num{color:#c97700}
+html[data-theme=pop] .top i{color:var(--ink)}
+html[data-theme=pop] .go{border-top:3px dashed var(--ink);color:var(--ink)}
+html[data-theme=pop] .card[aria-pressed=true]{background:var(--cran);transform:none}
+html[data-theme=pop] .card[aria-pressed=true] .num{color:#fff}
+html[data-theme=pop] .minus{border:3px solid var(--ink);background:#fff;color:var(--cran-d)}
+html[data-theme=pop] .dock{background:var(--grn);color:#fff;backdrop-filter:none;border-top:3px solid var(--ink)}
+html[data-theme=pop] .dock small{color:#e8fff0}
+html[data-theme=pop] .dock #confirm{background:var(--sun);color:var(--ink)}
+html[data-theme=pop] .empty i{color:var(--cran)}
+html[data-theme=pop] .bar-i{height:10px;border-radius:6px;border:2px solid var(--ink)}
+html[data-theme=pop] .li.top.r1{background:var(--sun)}
+html[data-theme=pop] .li em{background:var(--ink);color:#fff;padding:4px 14px;border-radius:999px}
+html[data-theme=pop] .rib{display:none}
+html[data-theme=pop] .disc{border:3px solid var(--ink);background:var(--hi);color:var(--ink);transform:rotate(-8deg);box-shadow:2px 2px 0 var(--ink)}
+html[data-theme=pop] .r1{--hi:#ffc233}
+html[data-theme=pop] .r2{--hi:#dfe7ea}
+html[data-theme=pop] .r3{--hi:#f4a259}
+html[data-theme=pop] .r4{--hi:#7bd389}
+html[data-theme=pop] .r4 .disc{color:var(--ink)}
+html[data-theme=pop] .pl1{color:var(--ink)}
+html[data-theme=pop] .tie{border:2px solid var(--ink);color:var(--ink);background:#fff}
+html[data-theme=pop] .tie:hover{background:var(--sun)}
+html[data-theme=pop] .pop{background:#fff;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+html[data-theme=pop] .pop b{color:var(--cran-d)}
+html[data-theme=pop] .toast{background:var(--ink);color:#fff;box-shadow:4px 4px 0 var(--cran)}
+html[data-theme=pop] .toast button{background:var(--sun);color:var(--ink)}
+html[data-theme=pop] dialog,html[data-theme=pop] .more summary{color:var(--ink)}
+html[data-theme=pop] .li.top{border-color:var(--ink)}
+html[data-theme=pop] .tbtn{border:3px solid var(--ink);background:#fff;color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+html[data-theme=pop] .tbtn:hover{background:var(--sun)}
+html[data-theme=pop] .tmenu{background:#fff;color:var(--ink);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+html[data-theme=pop] .topt:hover{background:var(--pine)}
+html[data-theme=pop] .topt[aria-checked=true]{background:var(--sun)}
+html[data-theme=pop] .topt .fa-check{color:var(--ink)}
+html[data-theme=pop] .tlist .topt{border:2px solid var(--ink)}
+
+/* effects: confetti, boing on pick, sticker pop on medals */
+html[data-theme=pop] .pf{opacity:.9}
+html[data-theme=pop] .pf i{animation:pop-flip var(--fl) ease-in-out infinite}
+@keyframes pop-flip{50%{transform:scaleY(.2)}}
+html[data-theme=pop] .card.just{animation:pop-boing .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop-boing{0%{transform:scale(.9,1.08)}45%{transform:scale(1.07,.93)}100%{transform:none}}
+html[data-theme=pop] .li.top .disc{animation:pop-sticker .65s cubic-bezier(.3,1.7,.5,1) both;animation-delay:calc(var(--i,0)*.14s + .25s)}
+@keyframes pop-sticker{0%{transform:scale(0) rotate(-50deg)}100%{transform:scale(1) rotate(-8deg)}}
+html[data-theme=pop] .bp{border-radius:2px}
